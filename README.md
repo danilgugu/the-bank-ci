@@ -1,6 +1,6 @@
 # the-bank-ci
 
-Reusable GitHub Actions workflows for all **The Bank** repositories (see ADR-0002 in `the-bank-docs`).
+Reusable GitHub Actions workflows for all **The Bank** repositories (see ADR-0002 in `the-bank`).
 
 | Workflow | Purpose |
 |---|---|
