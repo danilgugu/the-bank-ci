@@ -14,7 +14,7 @@ on:
         default: go.mod
       golangci-lint-version:
         type: string
-        default: v2.6
+        default: v2.16
       coverage-threshold:
         description: Minimum total coverage percentage (0 disables the gate).
         type: number
